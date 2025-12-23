@@ -1,0 +1,6 @@
+{
+  "scope": "x_mecr_asset_track",
+  "scopeId": "9ad39df2fb28fe9054c0f7ac7befdcf1",
+  "name": "Asset Tracki",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
